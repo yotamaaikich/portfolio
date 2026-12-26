@@ -1,9 +1,9 @@
 (() => {
   const copy = {
-    "上書きのあとで": ["After Save", "覆盖之后"],
+    "糸遣い": ["Puppeteer", "操偶师"],
     "PG1 / 課題06": ["PG1 / Assignment 06", "PG1 / 作业06"],
-    "ロードするたびに、置いてきた一日が街に残る。写真と留守電を残すか消すか、最後に糸遣いとどう決着をつけるかで、結末が変わる短編弾幕RPGです。": ["A short bullet-hell RPG set in a town made of days left behind each time you reload. Which memories you keep and how you face the puppeteer change the ending.", "每次读档，留下的日子都会汇聚到这座小镇。是留下照片和留言，还是将它们抹去？你的选择和与操偶师的最后一战将决定结局。"],
-    "上書きのあとでの戦闘画面。糸遣いと対話する場面": ["Talking to the puppeteer in After Save", "《覆盖之后》中与操偶师对话的战斗画面"],
+    "赤い予告線を見て、6種類のビームをよけるゲームです。木片でできた人形を攻撃するか、糸をほどいて解放するかを選べます。": ["Watch the red warning lines and dodge six beam patterns. Fight the wooden puppet or untie its strings to set it free.", "注意红色预警线，躲开六种光束。你可以攻击木偶，也可以解开丝线让它重获自由。"],
+    "十字棒からつり下げられた木片の人形との戦闘画面": ["A wooden marionette suspended from a crossbar in battle", "与悬挂在十字木杆下的木偶战斗的画面"],
     "GitHub・遊び方": ["GitHub / How to play", "GitHub / 玩法"],
     "Windows版": ["Windows download", "Windows 版"],
     "食堂の混雑状況・予測・メニューを確認できるWebアプリ。5人のチームで制作し、GitHub Pagesで公開中。": ["A five-person team project for checking cafeteria crowd levels, forecasts, and menus, now published on GitHub Pages.","五人团队开发的食堂拥挤情况、预测与菜单查询应用，现已发布到 GitHub Pages。"],
@@ -755,7 +755,7 @@
       { href: "project-piano-pulse.html", labels: ["PIANO PULSE 音楽ゲーム", "PIANO PULSE rhythm game", "PIANO PULSE 音乐游戏"], terms: ["piano", "pulse", "音ゲー", "音楽", "ピアノ", "rhythm"] },
       { href: "project-aimforge.html", labels: ["AimForge エイム練習アプリ", "AimForge aim trainer", "AimForge 瞄准训练"], terms: ["aim", "aimforge", "エイム", "練習", "瞄准"] },
       { href: "project-portfolio.html", labels: ["ポートフォリオサイト", "Portfolio website", "作品集网站"], terms: ["portfolio", "ポートフォリオ", "作品集"] },
-      { href: "projects.html#project-after-save", labels: ["上書きのあとで", "After Save", "覆盖之后"], terms: ["after", "save", "上書き", "pg1", "課題06", "pygame", "弾幕", "rpg"] },
+      { href: "projects.html#project-after-save", labels: ["糸遣い", "Puppeteer", "操偶师"], terms: ["puppet", "糸遣い", "ビーム", "pg1", "課題06", "pygame", "弾幕", "rpg"] },
       { href: "projects.html#project-turtle-graphics", labels: ["タートルグラフィックス", "Turtle graphics", "海龟绘图"], terms: ["turtle", "タートル", "graphics", "グラフィックス"] },
       { href: "projects.html#project-touhou-shooter", labels: ["東方風シューティングゲーム", "Touhou-inspired shooter", "东方风格射击游戏"], terms: ["touhou", "東方", "shooter", "シューティング"] },
       { href: "about.html", labels: ["プロフィール", "Profile", "个人资料"], terms: ["about", "profile", "自己紹介", "プロフィール"] },
