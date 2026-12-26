@@ -405,3 +405,7 @@ h3 { font-size: 1.05rem; line-height: 1.5; margin-bottom: .6rem; }
 
 
 .visual-piano-pulse{padding:0;background:var(--bg)}.piano-pulse-art{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
+
+.visual-after-save { padding: 0; background: #000; }
+.visual-after-save img { display: block; width: 100%; height: 100%; position: absolute; inset: 0; object-fit: contain; image-rendering: pixelated; }
+#project-after-save { scroll-margin-top: 6rem; }
