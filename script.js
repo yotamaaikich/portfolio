@@ -2,8 +2,8 @@
   const copy = {
     "糸遣い": ["Puppeteer", "操偶师"],
     "PG1 / 課題06": ["PG1 / Assignment 06", "PG1 / 作业06"],
-    "赤い予告線を見て、6種類のビームをよけるゲームです。木片でできた人形を攻撃するか、糸をほどいて解放するかを選べます。": ["Watch the red warning lines and dodge six beam patterns. Fight the wooden puppet or untie its strings to set it free.", "注意红色预警线，躲开六种光束。你可以攻击木偶，也可以解开丝线让它重获自由。"],
-    "十字棒からつり下げられた木片の人形との戦闘画面": ["A wooden marionette suspended from a crossbar in battle", "与悬挂在十字木杆下的木偶战斗的画面"],
+    "赤い予告線を見て、6種類のビームをよけるゲームです。人形を攻撃するか、糸をほどいて解放するかを選べます。": ["Watch the red warning lines and dodge six beam patterns. Fight the puppet or untie its strings to set it free.", "注意红色预警线，躲开六种光束。你可以攻击人偶，也可以解开丝线让它重获自由。"],
+    "十字棒からつり下げられたドレス姿の人形との戦闘画面": ["A marionette in a dress suspended from a crossbar in battle", "与悬挂在十字木杆下、穿着连衣裙的人偶战斗的画面"],
     "GitHub・遊び方": ["GitHub / How to play", "GitHub / 玩法"],
     "Windows版": ["Windows download", "Windows 版"],
     "食堂の混雑状況・予測・メニューを確認できるWebアプリ。5人のチームで制作し、GitHub Pagesで公開中。": ["A five-person team project for checking cafeteria crowd levels, forecasts, and menus, now published on GitHub Pages.","五人团队开发的食堂拥挤情况、预测与菜单查询应用，现已发布到 GitHub Pages。"],
