@@ -1,6 +1,6 @@
 (() => {
   const copy = {
-    "糸遣い": ["Puppeteer", "操偶师"],
+    "PUPPETALE": ["PUPPETALE", "PUPPETALE"],
     "PG1 / 課題06": ["PG1 / Assignment 06", "PG1 / 作业06"],
     "赤い予告線を見て、6種類のビームをよけるゲームです。人形を攻撃するか、糸をほどいて解放するかを選べます。": ["Watch the red warning lines and dodge six beam patterns. Fight the puppet or untie its strings to set it free.", "注意红色预警线，躲开六种光束。你可以攻击人偶，也可以解开丝线让它重获自由。"],
     "十字棒からつり下げられたドレス姿の人形との戦闘画面": ["A marionette in a dress suspended from a crossbar in battle", "与悬挂在十字木杆下、穿着连衣裙的人偶战斗的画面"],
@@ -755,7 +755,7 @@
       { href: "project-piano-pulse.html", labels: ["PIANO PULSE 音楽ゲーム", "PIANO PULSE rhythm game", "PIANO PULSE 音乐游戏"], terms: ["piano", "pulse", "音ゲー", "音楽", "ピアノ", "rhythm"] },
       { href: "project-aimforge.html", labels: ["AimForge エイム練習アプリ", "AimForge aim trainer", "AimForge 瞄准训练"], terms: ["aim", "aimforge", "エイム", "練習", "瞄准"] },
       { href: "project-portfolio.html", labels: ["ポートフォリオサイト", "Portfolio website", "作品集网站"], terms: ["portfolio", "ポートフォリオ", "作品集"] },
-      { href: "projects.html#project-after-save", labels: ["糸遣い", "Puppeteer", "操偶师"], terms: ["puppet", "糸遣い", "ビーム", "pg1", "課題06", "pygame", "弾幕", "rpg"] },
+      { href: "projects.html#project-after-save", labels: ["PUPPETALE", "PUPPETALE", "PUPPETALE"], terms: ["puppet", "doll", "不気味な人形", "ビーム", "pg1", "課題06", "pygame", "弾幕", "rpg"] },
       { href: "projects.html#project-turtle-graphics", labels: ["タートルグラフィックス", "Turtle graphics", "海龟绘图"], terms: ["turtle", "タートル", "graphics", "グラフィックス"] },
       { href: "projects.html#project-touhou-shooter", labels: ["東方風シューティングゲーム", "Touhou-inspired shooter", "东方风格射击游戏"], terms: ["touhou", "東方", "shooter", "シューティング"] },
       { href: "about.html", labels: ["プロフィール", "Profile", "个人资料"], terms: ["about", "profile", "自己紹介", "プロフィール"] },
