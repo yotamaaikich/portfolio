@@ -6,7 +6,7 @@
 
 ## 掲載作品
 
-- **課題06：PUPPETALE** — PythonとPygameで作ったボス戦。6種類のビームをよけながら、「不気味な人形」と戦います。[GitHub・遊び方](https://github.com/yotamaaikich/after-save) / [Windows版](https://github.com/yotamaaikich/after-save/releases/latest)
+- **課題06：PUPPETALE** — Pythonとpygame-ceで作った弾幕ゲームです。人形を倒すか、糸をほどいて解放するとクリアです。[Windows版をダウンロード（.exe）](https://github.com/yotamaaikich/after-save/releases/latest/download/PUPPETALE.exe) / [遊び方・ソースコード](https://github.com/yotamaaikich/after-save#readme)
 
 - **PIANO PULSE** — 8キーで演奏するブラウザーリズムゲーム。長押し・同時押し・HARD限定FLOAT（フロート）、難易度別チュートリアル、オンラインランキングを搭載しています。Codexを使用して制作しています。[プレイする](https://yotamaaikich.github.io/pulse-eight/) / [GitHub](https://github.com/yotamaaikich/pulse-eight)
 
