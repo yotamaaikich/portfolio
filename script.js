@@ -2,9 +2,9 @@
   const copy = {
     "PUPPETALE": ["PUPPETALE", "PUPPETALE"],
     "PG1 / 課題06": ["PG1 / Assignment 06", "PG1 / 作业06"],
-    "「不気味な人形」と戦う弾幕ゲームです。6種類のビームをよけながら、人形を倒すか、糸をほどいて解放します。": ["Dodge six beam patterns in a duel with an eerie puppet. Defeat it or untie its strings to set it free.", "在弹幕游戏中挑战诡异的人偶。躲开六种光束，击败人偶或解开丝线让它重获自由。"],
-    "矢印キーで移動、ZかEnterで決定、Xで戻ります。": ["Move with the arrow keys, confirm with Z or Enter, and go back with X.", "方向键移动，Z 或回车键确认，X 返回。"],
-    "不気味な人形が放つX字のビームを青い星がよける場面": ["The blue star dodging four diagonal beams fired by the puppet", "蓝色星星躲避人偶发射的交叉光束"],
+    "「不気味な人形」と戦う弾幕ゲームです。糸をほどくか、人形にダメージを与えると攻撃が激しくなります。": ["Duel an eerie puppet. Its attacks intensify as you untie its strings or deal damage.", "与诡异的人偶对战。每解开一根丝线或对人偶造成一定伤害，攻击就会变得更猛烈。"],
+    "赤いハートは矢印キーで移動。青いときは引かれる方向と逆のキーでジャンプします。": ["Move the red heart with the arrow keys. When it turns blue, press against the pull to jump.", "用方向键移动红心。变成蓝心时，按拉力相反方向的键跳跃。"],
+    "赤いハートでX字のビームをよけて黄色の結び目を取る場面": ["A red heart dodges crossing beams to collect a yellow knot", "红心躲避交叉光束，收集黄色绳结"],
     "遊び方・ソースコード（GitHub）": ["How to play and source code (GitHub)", "玩法与源代码（GitHub）"],
     "Windows版をダウンロード（.exe）": ["Download for Windows (.exe)", "下载 Windows 版（.exe）"],
     "食堂の混雑状況・予測・メニューを確認できるWebアプリ。5人のチームで制作し、GitHub Pagesで公開中。": ["A five-person team project for checking cafeteria crowd levels, forecasts, and menus, now published on GitHub Pages.","五人团队开发的食堂拥挤情况、预测与菜单查询应用，现已发布到 GitHub Pages。"],
