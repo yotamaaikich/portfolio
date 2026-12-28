@@ -2,9 +2,9 @@
   const copy = {
     "PUPPETALE": ["PUPPETALE", "PUPPETALE"],
     "PG1 / 課題06": ["PG1 / Assignment 06", "PG1 / 作业06"],
-    "「不気味な人形」と戦う弾幕ゲームです。糸をほどくか、人形にダメージを与えると攻撃が激しくなります。": ["Duel an eerie puppet. Its attacks intensify as you untie its strings or deal damage.", "与诡异的人偶对战。每解开一根丝线或对人偶造成一定伤害，攻击就会变得更猛烈。"],
+    "「不気味な人形」と戦う弾幕ゲームです。ウサギはハートを狙い、クマは太いビームを撃ち、フクロウは枠を囲むように連射します。": ["Fight an eerie puppet. Plush rabbits aim at the heart, bears fire wide beams, and owls shoot in succession around the arena.", "与诡异的人偶对战。兔子玩偶瞄准红心，熊玩偶发射粗光束，猫头鹰玩偶沿着边框依次射击。"],
     "赤いハートは矢印キーで移動。青いときは引かれる方向と逆のキーでジャンプします。": ["Move the red heart with the arrow keys. When it turns blue, press against the pull to jump.", "用方向键移动红心。变成蓝心时，按拉力相反方向的键跳跃。"],
-    "赤いハートでX字のビームをよけて黄色の結び目を取る場面": ["A red heart dodges crossing beams to collect a yellow knot", "红心躲避交叉光束，收集黄色绳结"],
+    "弧を描いて並んだフクロウのぬいぐるみが、枠の中央に向かってビームを連射する場面": ["Plush owls fire beams in an arc toward the center of the arena", "猫头鹰玩偶排成弧形，朝场地中心连续发射光束"],
     "遊び方・ソースコード（GitHub）": ["How to play and source code (GitHub)", "玩法与源代码（GitHub）"],
     "Windows版をダウンロード（.exe）": ["Download for Windows (.exe)", "下载 Windows 版（.exe）"],
     "食堂の混雑状況・予測・メニューを確認できるWebアプリ。5人のチームで制作し、GitHub Pagesで公開中。": ["A five-person team project for checking cafeteria crowd levels, forecasts, and menus, now published on GitHub Pages.","五人团队开发的食堂拥挤情况、预测与菜单查询应用，现已发布到 GitHub Pages。"],
@@ -751,7 +751,7 @@
     const destinations = [
       { href: "index.html", labels: ["ホーム", "Home", "首页"], terms: ["home", "トップ", "ホーム"] },
       { href: "projects.html", labels: ["制作物一覧", "All projects", "作品列表"], terms: ["project", "作品", "制作物", "一覧"] },
-      { href: "projects.html#project-puppetale", labels: ["PUPPETALE", "PUPPETALE", "PUPPETALE"], terms: ["puppet", "doll", "不気味な人形", "ビーム", "pg1", "課題06", "pygame", "弾幕", "rpg"] },
+      { href: "projects.html#project-puppetale", labels: ["PUPPETALE", "PUPPETALE", "PUPPETALE"], terms: ["puppet", "doll", "不気味な人形", "ぬいぐるみ", "ビーム", "pg1", "課題06", "pygame", "弾幕", "rpg"] },
       { href: "project-cafeteria.html", labels: ["食堂混雑状況確認サイト", "Cafeteria crowd monitor", "食堂拥挤情况查询"], terms: ["cafeteria", "食堂", "混雑"] },
       { href: "project-notification-calendar.html", labels: ["通知カレンダー", "Notification Calendar", "通知日历"], terms: ["notification", "teams", "通知", "予定"] },
       { href: "project-piano-pulse.html", labels: ["PIANO PULSE 音楽ゲーム", "PIANO PULSE rhythm game", "PIANO PULSE 音乐游戏"], terms: ["piano", "pulse", "音ゲー", "音楽", "ピアノ", "rhythm"] },
