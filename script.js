@@ -3,7 +3,7 @@
     "PUPPETALE": ["PUPPETALE", "PUPPETALE"],
     "PG1 / 課題06": ["PG1 / Assignment 06", "PG1 / 作业06"],
     "「不気味な人形」と戦う弾幕ゲームです。ウサギはハートを狙い、クマは太いビームを撃ち、フクロウは枠を囲むように連射します。": ["Fight an eerie puppet. Plush rabbits aim at the heart, bears fire wide beams, and owls shoot in succession around the arena.", "与诡异的人偶对战。兔子玩偶瞄准红心，熊玩偶发射粗光束，猫头鹰玩偶沿着边框依次射击。"],
-    "赤いハートは矢印キーで移動。青いときは引かれる方向と逆のキーでジャンプします。": ["Move the red heart with the arrow keys. When it turns blue, press against the pull to jump.", "用方向键移动红心。变成蓝心时，按拉力相反方向的键跳跃。"],
+    "赤いハートは矢印キーかWASDで移動。青いときは引かれる方向と逆のキーでジャンプします。": ["Move the red heart with the arrow keys or WASD. When it turns blue, press against the pull to jump.", "用方向键或 WASD 移动红心。变成蓝心时，按拉力相反方向的键跳跃。"],
     "弧を描いて並んだフクロウのぬいぐるみが、枠の中央に向かってビームを連射する場面": ["Plush owls fire beams in an arc toward the center of the arena", "猫头鹰玩偶排成弧形，朝场地中心连续发射光束"],
     "遊び方・ソースコード（GitHub）": ["How to play and source code (GitHub)", "玩法与源代码（GitHub）"],
     "Windows版をダウンロード（.exe）": ["Download for Windows (.exe)", "下载 Windows 版（.exe）"],
